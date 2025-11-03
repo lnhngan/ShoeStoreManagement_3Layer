@@ -1,0 +1,11 @@
+C:\Users\huung\Documents\QLCHGiayDep\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+C:\Users\huung\Documents\QLCHGiayDep\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+C:\Users\huung\Documents\QLCHGiayDep\BUS\bin\Debug\BUS.dll
+C:\Users\huung\Documents\QLCHGiayDep\BUS\bin\Debug\BUS.pdb
+C:\Users\huung\Documents\QLCHGiayDep\BUS\bin\Debug\DAO.dll
+C:\Users\huung\Documents\QLCHGiayDep\BUS\bin\Debug\DTO.dll
+C:\Users\huung\Documents\QLCHGiayDep\BUS\bin\Debug\DAO.pdb
+C:\Users\huung\Documents\QLCHGiayDep\BUS\bin\Debug\DTO.pdb
+C:\Users\huung\Documents\QLCHGiayDep\BUS\obj\Debug\BUS.csproj.Up2Date
+C:\Users\huung\Documents\QLCHGiayDep\BUS\obj\Debug\BUS.dll
+C:\Users\huung\Documents\QLCHGiayDep\BUS\obj\Debug\BUS.pdb

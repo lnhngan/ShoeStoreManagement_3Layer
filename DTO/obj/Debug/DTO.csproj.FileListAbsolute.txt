@@ -1,0 +1,6 @@
+C:\Users\huung\Documents\QLCHGiayDep\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+C:\Users\huung\Documents\QLCHGiayDep\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+C:\Users\huung\Documents\QLCHGiayDep\DTO\bin\Debug\DTO.dll
+C:\Users\huung\Documents\QLCHGiayDep\DTO\bin\Debug\DTO.pdb
+C:\Users\huung\Documents\QLCHGiayDep\DTO\obj\Debug\DTO.dll
+C:\Users\huung\Documents\QLCHGiayDep\DTO\obj\Debug\DTO.pdb

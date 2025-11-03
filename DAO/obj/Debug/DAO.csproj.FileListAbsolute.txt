@@ -1,0 +1,9 @@
+C:\Users\huung\Documents\QLCHGiayDep\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+C:\Users\huung\Documents\QLCHGiayDep\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+C:\Users\huung\Documents\QLCHGiayDep\DAO\bin\Debug\DAO.dll
+C:\Users\huung\Documents\QLCHGiayDep\DAO\bin\Debug\DAO.pdb
+C:\Users\huung\Documents\QLCHGiayDep\DAO\bin\Debug\DTO.dll
+C:\Users\huung\Documents\QLCHGiayDep\DAO\bin\Debug\DTO.pdb
+C:\Users\huung\Documents\QLCHGiayDep\DAO\obj\Debug\DAO.csproj.Up2Date
+C:\Users\huung\Documents\QLCHGiayDep\DAO\obj\Debug\DAO.dll
+C:\Users\huung\Documents\QLCHGiayDep\DAO\obj\Debug\DAO.pdb

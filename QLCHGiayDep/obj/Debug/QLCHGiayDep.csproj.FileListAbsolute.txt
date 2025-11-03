@@ -1,0 +1,17 @@
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiayDep.csproj.AssemblyReference.cache
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiayDep.frm_Main.resources
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiayDep.Properties.Resources.resources
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiayDep.csproj.GenerateResource.cache
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiayDep.csproj.CoreCompileInputs.cache
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\QLCHGiayDep.exe.config
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\QLCHGiayDep.exe
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\QLCHGiayDep.pdb
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\BUS.dll
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\DAO.dll
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\DTO.dll
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\BUS.pdb
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\DAO.pdb
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\bin\Debug\DTO.pdb
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiay.B7BBBFA9.Up2Date
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiayDep.exe
+C:\Users\huung\Documents\QLCHGiayDep\QLCHGiayDep\obj\Debug\QLCHGiayDep.pdb
